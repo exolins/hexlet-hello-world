@@ -1,0 +1,1 @@
+print('hexlet-hello-world')
